@@ -32709,5 +32709,12 @@
     "author": "spenhos",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Insert Hebrew Bible (Torah/Tanakh) verses with nikud and cantillation, fully offline. Search Hebrew naturally with your regular keyboard — type 'bereshit' to find בראשית, no keyboard switching. Optional translations and AlHaTorah links.",
     "repo": "spenhos/obsidian-torah-verse-inserter"
+  },
+  {
+    "id": "typing-glow-particles",
+    "name": "Typing Glow Particles",
+    "author": "MOBTIS",
+    "description": "This plugin has not been manually reviewed by Obsidian staff. Adds subtle glowing particles around the cursor while you type.",
+    "repo": "Troys123923/typing-glow-particles"
   }
 ]
